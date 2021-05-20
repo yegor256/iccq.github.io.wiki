@@ -1,0 +1,1 @@
+Convert image to SVG: https://www.vectorizer.io/images/upload.html
